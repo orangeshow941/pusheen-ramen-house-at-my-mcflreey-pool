@@ -1,0 +1,9 @@
+class pusheen_ramen_house:
+    __privateresope= 1
+    def __privcup(self):
+        print("hello im inside eating pusheen's ramen")
+    def pusheen(self):
+        print("you can no use this:", pusheen_ramen_house.__privcup)
+food = pusheen_ramen_house()
+food.pusheen()
+food.__privcup
